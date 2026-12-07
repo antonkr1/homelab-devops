@@ -24,7 +24,7 @@ spec:
         - name: web
           # Image construite par GitHub Actions (branche dev).
           # Le tag est mis à jour automatiquement par le pipeline (commit dans ce dépôt).
-          image: ghcr.io/antonkr1/pomassistant:20261207-0957-ed91033
+          image: ghcr.io/antonkr1/pomassistant:20261207-1024-2717315
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
